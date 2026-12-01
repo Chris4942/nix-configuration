@@ -5,6 +5,7 @@
   pkgs,
   home-manager,
   noctalia-flake,
+  lib,
   ...
 }:
 {
@@ -37,6 +38,9 @@
   virtualisation.docker.enable = true;
 
   qt.enable = true;
+
+  services.displayManager.defaultSession = lib.mkForce "niri";
+  programs.ssh.askPassword = lib.mkForce "${pkgs.seahorse}/libexec/seahorse/ssh-askpass";
 
   home-manager = {
     extraSpecialArgs = {
