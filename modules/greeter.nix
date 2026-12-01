@@ -4,7 +4,7 @@ let
     include /etc/sway/config.d/*
 
     output HDMI-A-1 disable
-    exec "${config.programs.regreet.package}/bin/regreet; ${pkgs.sway}/bin/swaymsg exit"
+    exec "${config.services.displayManager.regreet.package}/bin/regreet; ${pkgs.sway}/bin/swaymsg exit"
   '';
 in
 {
