@@ -38,6 +38,11 @@
           desc = "Bluetooth Manager";
           cmd = "${pkgs.blueman}/bin/blueman-manager";
         }
+        {
+          key = "t";
+          desc = "Steam";
+          cmd = "${pkgs.steam}/bin/steam";
+        }
       ];
     };
   };
