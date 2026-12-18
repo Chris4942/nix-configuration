@@ -17,31 +17,36 @@
       margin_bottom = 0;
       margin_left = 0;
       margin_top = 0;
-      menu = [
+      menu = with pkgs; [
         {
           key = "b";
           desc = "Browser";
-          cmd = "${pkgs.firefox}/bin/firefox";
+          cmd = "${firefox}/bin/firefox";
         }
         {
           key = "d";
           desc = "Discord";
-          cmd = "${pkgs.discord}/bin/discord";
+          cmd = "${discord}/bin/discord";
         }
         {
           key = "p";
           desc = "Audio Controller";
-          cmd = "${pkgs.pavucontrol}/bin/pavucontrol";
+          cmd = "${pavucontrol}/bin/pavucontrol";
         }
         {
           key = "l";
           desc = "Bluetooth Manager";
-          cmd = "${pkgs.blueman}/bin/blueman-manager";
+          cmd = "${blueman}/bin/blueman-manager";
         }
         {
           key = "t";
           desc = "Steam";
-          cmd = "${pkgs.steam}/bin/steam";
+          cmd = "${steam}/bin/steam";
+        }
+        {
+          key = "o";
+          desc = "Obsidian";
+          cmd = "${obsidian}/bin/obsidian";
         }
       ];
     };
