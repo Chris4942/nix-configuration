@@ -19,6 +19,13 @@ in
         ];
       };
       wallpaper.default.path = cwest.background;
+      dock = {
+        enabled = true;
+        reserve_space = false;
+        auto_hide = false;
+        smart_auto_hide = true;
+        auto_hide_reveal_delay_ms = 100;
+      };
     };
   };
 }
