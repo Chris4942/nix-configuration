@@ -4,7 +4,7 @@ pkgs: with pkgs; [
   git
   openssh
   xsel
-  python313
+  python3
   jq
   ripgrep
   inxi
