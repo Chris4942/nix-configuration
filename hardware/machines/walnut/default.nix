@@ -31,7 +31,7 @@ nixpkgs.lib.nixosSystem {
     ./hardware.nix
     ./wake-on-lan.nix
     ../../../hardware/drivers/amdgpu.nix
-    ../../../modules/desktop-environment/gnome.nix
+    # ../../../modules/desktop-environment/gnome.nix
     ../../../modules/libre-office.nix
     ../../../modules/automated-garbage-collection.nix
     # ../../../modules/desktop-environment/hyprland.nix
