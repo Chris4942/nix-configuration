@@ -39,6 +39,24 @@
     ];
   };
 
+  fileSystems."/mnt/games-raw" = {
+    device = "/dev/disk/by-label/GAMES";
+    fsType = "ext4";
+  };
+
+  environment.systemPackages = [ pkgs.bindfs ];
+
+  fileSystems."/mnt/games" = {
+    device = "/mnt/games";
+    fsType = "fuse.bindfs";
+    options = [
+      "perms=0660:+X"
+      "mirror-only=@gamers"
+      "create-for-group=gamers"
+      "create-with-perms=0660:+X"
+    ];
+  };
+
   swapDevices = [
     { device = "/dev/disk/by-uuid/c653a2bb-eb7b-4488-9553-846bbc22bdd1"; }
   ];

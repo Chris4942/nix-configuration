@@ -13,4 +13,5 @@ pkgs: with pkgs; [
   kitty
   obsidian
   speedtest-cli
+  gptfdisk
 ]
