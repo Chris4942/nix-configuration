@@ -47,7 +47,7 @@
   environment.systemPackages = [ pkgs.bindfs ];
 
   fileSystems."/mnt/games" = {
-    device = "/mnt/games";
+    device = "/mnt/games-raw";
     fsType = "fuse.bindfs";
     options = [
       "perms=0660:+X"
