@@ -1,4 +1,6 @@
 {
+  systemd.user.settings.Manager.DefaultTimeoutStopSec = "10s";
+
   hardware.steam-hardware.enable = true;
 
   # make steam work
