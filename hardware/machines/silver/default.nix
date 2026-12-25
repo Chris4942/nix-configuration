@@ -17,25 +17,23 @@ nixpkgs.lib.nixosSystem {
       ;
   };
   modules = [
-    # self.nixosModules.cwest-niri
     ./configuration.nix
     ../../../modules/fonts.nix
     ../../../modules/localization/new-york.nix
     ../../../modules/bash/nixos-module.nix
-    # ../../../modules/syncthing.nix
     # ../../../modules/nix-ld.nix
-    # ../../../modules/xinput.nix
-    # ../../../modules/steam.nix
-    # ../../../modules/audio.nix
+    ../../../modules/xinput.nix
+    ../../../modules/steam.nix
+    ../../../modules/audio.nix
     ../../../modules/nvf/module.nix
     ./hardware.nix
-    # ../../../modules/libre-office.nix
-    # ../../../modules/automated-garbage-collection.nix
+    ../../../modules/libre-office.nix
+    ../../../modules/automated-garbage-collection.nix
     # ../../../modules/enable-bluetooth-on-boot.nix
     # ../../../modules/anki.nix
     nvf.nixosModules.default
     home-manager.nixosModules.default
-    # ../../../modules/xdg.nix
+    ../../../modules/xdg.nix
     ../../../modules/desktop-environment/niri.nix
     # ../../../modules/greeter.nix
     ../../../modules/desktop-environment/kde.nix
