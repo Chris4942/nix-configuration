@@ -5,6 +5,7 @@
   noctalia-flake,
   cwest-niri,
   self,
+  nixos-hardware,
   ...
 }:
 nixpkgs.lib.nixosSystem {
@@ -38,5 +39,6 @@ nixpkgs.lib.nixosSystem {
     ../../../modules/greeter.nix
     ../../../modules/desktop-environment/kde.nix
     ../../../modules/packages/system.nix
+    nixos-hardware.nixosModules.framework-amd-ai-300-series
   ];
 }
