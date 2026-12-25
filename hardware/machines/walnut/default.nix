@@ -31,6 +31,7 @@ nixpkgs.lib.nixosSystem {
     ./hardware.nix
     ./wake-on-lan.nix
     ../../../hardware/drivers/amdgpu.nix
+    ../../../modules/greeter.nix
     # ../../../modules/desktop-environment/gnome.nix
     ../../../modules/libre-office.nix
     ../../../modules/automated-garbage-collection.nix
@@ -43,7 +44,7 @@ nixpkgs.lib.nixosSystem {
     ../../../modules/xdg.nix
     # ./vm.nix
     ../../../modules/desktop-environment/niri.nix
-    ../../../modules/greeter.nix
+    ./greeter.nix
     ../../../modules/desktop-environment/kde.nix
   ];
 }
