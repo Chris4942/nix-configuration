@@ -39,5 +39,6 @@ nixpkgs.lib.nixosSystem {
     # ../../../modules/desktop-environment/niri.nix
     # ../../../modules/greeter.nix
     # ../../../modules/desktop-environment/kde.nix
+    ../../../modules/packages/system.nix
   ];
 }
