@@ -35,7 +35,7 @@ nixpkgs.lib.nixosSystem {
     home-manager.nixosModules.default
     ../../../modules/xdg.nix
     ../../../modules/desktop-environment/niri.nix
-    # ../../../modules/greeter.nix
+    ../../../modules/greeter.nix
     ../../../modules/desktop-environment/kde.nix
     ../../../modules/packages/system.nix
   ];
