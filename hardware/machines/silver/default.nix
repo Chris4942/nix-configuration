@@ -27,7 +27,7 @@ nixpkgs.lib.nixosSystem {
     # ../../../modules/xinput.nix
     # ../../../modules/steam.nix
     # ../../../modules/audio.nix
-    # ../../../modules/nvf/module.nix
+    ../../../modules/nvf/module.nix
     ./hardware.nix
     # ./wake-on-lan.nix
     # ../../../hardware/drivers/amdgpu.nix
@@ -38,7 +38,7 @@ nixpkgs.lib.nixosSystem {
     # ../../../modules/enable-bluetooth-on-boot.nix
     # # ../../../modules/fcitx5.nix
     # ../../../modules/anki.nix
-    # nvf.nixosModules.default
+    nvf.nixosModules.default
     # home-manager.nixosModules.default
     # ../../../modules/xdg.nix
     # # ./vm.nix
