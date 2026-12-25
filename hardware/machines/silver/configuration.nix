@@ -2,7 +2,13 @@
 # your system. Help is available in the configuration.nix(5) man page, on
 # https://search.nixos.org/options and in the NixOS manual (`nixos-help`).
 
-{ config, pkgs, ... }:
+{
+  pkgs,
+  home-manager,
+  noctalia-flake,
+  lib,
+  ...
+}:
 
 {
   imports = [ ];
@@ -22,8 +28,7 @@
   services.xserver.enable = true;
 
   # Enable the KDE Plasma Desktop Environment.
-  services.displayManager.sddm.enable = true;
-  services.desktopManager.plasma6.enable = true;
+  services.displayManager.defaultSession = lib.mkForce "niri";
 
   # Configure keymap in X11
   services.xserver.xkb = {
@@ -49,6 +54,15 @@
   # Enable touchpad support (enabled default in most desktopManager).
   # services.libinput.enable = true;
 
+  home-manager = {
+    extraSpecialArgs = {
+      inherit home-manager noctalia-flake pkgs;
+    };
+    users = {
+      cwest = import ./users/cwest.nix;
+    };
+  };
+
   # Define a user account. Don't forget to set a password with ‘passwd’.
   users.users."cwest" = {
     isNormalUser = true;
@@ -57,10 +71,7 @@
       "networkmanager"
       "wheel"
     ];
-    packages = with pkgs; [
-      kdePackages.kate
-      #  thunderbird
-    ];
+    packages = (import ../../../packages/lists/cwest-user-standard.nix pkgs);
   };
 
   # Install firefox.
