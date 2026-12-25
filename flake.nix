@@ -55,6 +55,7 @@
         cwest-usb = import ./hardware/machines/cwest-usb inputs;
         cwest-usb-iso = import ./hardware/machines/cwest-usb-iso inputs;
         server = import ./hardware/machines/server inputs;
+	silver = import ./hardware/machines/silver inputs;
       };
 
       nixosModules.cwest-niri = { ... }: {
