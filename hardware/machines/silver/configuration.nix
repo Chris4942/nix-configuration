@@ -67,6 +67,7 @@
       (import ../../../packages/lists/cwest-user-standard.nix pkgs)
       ++ (with pkgs; [
         handbrake
+        brightnessctl
       ]);
   };
 
