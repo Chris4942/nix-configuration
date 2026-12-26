@@ -25,6 +25,7 @@
 
   networking.networkmanager.enable = true;
 
+  services.tailscale.enable = true;
   services.xserver.enable = true;
 
   services.displayManager.defaultSession = lib.mkForce "niri";

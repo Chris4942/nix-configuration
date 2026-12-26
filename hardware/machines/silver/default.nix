@@ -4,7 +4,6 @@
   nvf,
   noctalia-flake,
   cwest-niri,
-  self,
   nixos-hardware,
   ...
 }:
