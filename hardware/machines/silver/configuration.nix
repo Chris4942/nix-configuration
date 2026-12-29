@@ -70,6 +70,7 @@
         brightnessctl
         blender
         wl-clipboard
+        seafile-client
       ]);
   };
 
