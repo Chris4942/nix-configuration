@@ -69,6 +69,7 @@
         handbrake
         brightnessctl
         blender
+        wl-clipboard
       ]);
   };
 
