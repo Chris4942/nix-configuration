@@ -68,6 +68,7 @@
       ++ (with pkgs; [
         handbrake
         brightnessctl
+        blender
       ]);
   };
 
