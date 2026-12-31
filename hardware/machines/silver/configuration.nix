@@ -71,6 +71,7 @@
         blender
         wl-clipboard
         seafile-client
+        whatsapp-electron
       ]);
   };
 
