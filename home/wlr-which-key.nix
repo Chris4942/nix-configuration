@@ -48,6 +48,11 @@
           desc = "Obsidian";
           cmd = "${obsidian}/bin/obsidian";
         }
+        {
+          key = "s";
+          desc = "Spotify";
+          cmd = "${spotify}/bin/spotify";
+        }
       ];
     };
   };
