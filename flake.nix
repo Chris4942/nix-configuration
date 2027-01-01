@@ -2,6 +2,8 @@
   description = "Nixos config flake";
 
   inputs = {
+    # If broken, use this command to force to a different commit in the `flake.lock`
+    # `nix flake lock --override-input nixpkgs github:nixos/nixpkgs/<commit-hash>`
     nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11";
 
     home-manager = {
