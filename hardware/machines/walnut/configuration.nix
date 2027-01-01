@@ -148,6 +148,7 @@
 
   hardware.keyboard.qmk.enable = true; # Set up udev rules so that I can flash to the device
 
+  # Stops the /boot partition from filling up
   boot.loader.systemd-boot.configurationLimit = 3;
 
   # This value determines the NixOS release from which the default
