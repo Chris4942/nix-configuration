@@ -79,6 +79,9 @@
 
   nixpkgs.config.allowUnfree = true;
 
+  # Stops the /boot partition from filling up
+  boot.loader.systemd-boot.configurationLimit = 20;
+
   system.stateVersion = "26.11"; # Do not change this
 
 }
